@@ -1,0 +1,23 @@
+﻿{
+  "name": "Giao nhận thiết bị",
+  "short_name": "Giao nhận",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1f6feb",
+  "icons": [
+  {
+    "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232b7cff'/%3E%3Cstop offset='100%25' stop-color='%231754c2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='url(%23g)'/%3E%3Cpath d='M128 176l128-56 128 56-128 56z' fill='%23ffffff'/%3E%3Cpath d='M128 202l128 56v146l-128-56z' fill='%23e8f0fe'/%3E%3Cpath d='M384 202l-128 56v146l128-56z' fill='%23ffffff'/%3E%3Ccircle cx='388' cy='378' r='56' fill='%231a7f4b' stroke='%23ffffff' stroke-width='10'/%3E%3Cpath d='M366 364h40m0 0l-12-12m12 12l-12 12M410 392h-40m0 0l12-12m-12 12l12 12' stroke='%23ffffff' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E",
+    "sizes": "192x192 512x512",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  }
+],
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%231f6feb'/%3E%3Crect x='112' y='160' width='288' height='204' rx='26' fill='%23ffffff'/%3E%3Cpath d='M112 224h288M256 160v204' stroke='%231f6feb' stroke-width='20'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
