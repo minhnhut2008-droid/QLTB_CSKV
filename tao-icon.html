@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Tạo icon</title></head>
+<body>
+<button onclick="dl(192,'icon-192.png')">Tải icon-192.png</button>
+<button onclick="dl(512,'icon-512.png')">Tải icon-512.png</button>
+<script>
+function drawIcon(size){
+  const c=document.createElement('canvas');
+  c.width=size;c.height=size;
+  const ctx=c.getContext('2d');
+  const s=size/512;
+
+  // Nền bo góc xanh gradient
+  const grad=ctx.createLinearGradient(0,0,size,size);
+  grad.addColorStop(0,'#2b7cff');
+  grad.addColorStop(1,'#1754c2');
+  ctx.fillStyle=grad;
+  ctx.beginPath();
+  ctx.roundRect(0,0,size,size,116*s);
+  ctx.fill();
+
+  // Nắp hộp
+  ctx.fillStyle='#ffffff';
+  ctx.beginPath();
+  ctx.moveTo(128*s,176*s);
+  ctx.lineTo(256*s,120*s);
+  ctx.lineTo(384*s,176*s);
+  ctx.lineTo(256*s,232*s);
+  ctx.closePath();
+  ctx.fill();
+
+  // Thân hộp trái
+  ctx.fillStyle='#e8f0fe';
+  ctx.beginPath();
+  ctx.moveTo(128*s,202*s);
+  ctx.lineTo(256*s,258*s);
+  ctx.lineTo(256*s,404*s);
+  ctx.lineTo(128*s,348*s);
+  ctx.closePath();
+  ctx.fill();
+
+  // Thân hộp phải
+  ctx.fillStyle='#ffffff';
+  ctx.beginPath();
+  ctx.moveTo(384*s,202*s);
+  ctx.lineTo(256*s,258*s);
+  ctx.lineTo(256*s,404*s);
+  ctx.lineTo(384*s,348*s);
+  ctx.closePath();
+  ctx.fill();
+
+  // Huy hiệu mũi tên giao nhận góc dưới phải
+  ctx.fillStyle='#1a7f4b';
+  ctx.strokeStyle='#ffffff';
+  ctx.lineWidth=10*s;
+  ctx.beginPath();
+  ctx.arc(388*s,378*s,56*s,0,Math.PI*2);
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.strokeStyle='#ffffff';
+  ctx.lineWidth=8*s;
+  ctx.lineCap='round';
+  ctx.lineJoin='round';
+  ctx.beginPath();
+  // Mũi tên phải
+  ctx.moveTo(366*s,364*s);ctx.lineTo(406*s,364*s);
+  ctx.moveTo(394*s,352*s);ctx.lineTo(406*s,364*s);ctx.lineTo(394*s,376*s);
+  // Mũi tên trái
+  ctx.moveTo(410*s,392*s);ctx.lineTo(370*s,392*s);
+  ctx.moveTo(382*s,380*s);ctx.lineTo(370*s,392*s);ctx.lineTo(382*s,404*s);
+  ctx.stroke();
+
+  return c.toDataURL('image/png');
+}
+function dl(size,name){
+  const a=document.createElement('a');
+  a.href=drawIcon(size);
+  a.download=name;
+  a.click();
+}
+</script>
+</body>
+</html>
